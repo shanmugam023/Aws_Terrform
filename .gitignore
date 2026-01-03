@@ -1,0 +1,13 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Terraform lock file (OPTIONAL – usually keep it)
+# .terraform.lock.hcl
+
+# OS files
+*.log
+*.pem
+*.key
